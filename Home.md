@@ -2,7 +2,7 @@ Welcome to the rdmo-catalog-uaruhr wiki!
 
 #### changes to GDPR relatet questions in the uaruhr-rdmo-catalogs
 <table >
- <tr>  <td>
+ <tr>  <th style="text-align: justify">
   <p><b>Old Question (german)</b></p>
   </td>
   <td>  <p><b>New Question (german)</b></p>
@@ -14,7 +14,7 @@ Welcome to the rdmo-catalog-uaruhr wiki!
   <td><p><b>Enthält dieser Datensatz personenbezogene Daten?</b></p>
   <p>Europäisches Recht kann Geltung haben.</p>
   <p>Das Bundesdatenschutzgesetz definiert personenbezogene Daten als &#8222;Einzelangaben über persönliche
-  oder sachliche Verhältnisse einer bestimmten oder bestimmbaren natürlichen Person&#8220; (BDSG, &sect;3 Abs. 1)</p>
+  oder sachliche Verhältnisse einer bestimmten oder bestimmbaren natürlichen Person&#8220; <a href="https://www.gesetze-im-internet.de/bdsg_1990/__3.html">(BDSG, &sect;3 Abs. 1)</a></p>
   <p>Dabei wird von einer &#8222;bestimmten Person&#8220; gesprochen, wenn eindeutig
   erkennbar ist, zu welcher Person die Daten gehören. Um eine &#8222;bestimmbare Person&#8220; handelt es sich, wenn 
 mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vgl. Häder 2009, S. 7).</p>
@@ -66,15 +66,10 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   Act (EU NRWDSAnpUG-EU). <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a></p>
   </td>
  </tr>
- <tr>
-  <td>
-  <p><b>Welches Gesetz ist
-  bezüglich der Fragen des Datenschutzes für das Projekt
+ <tr><td> <p><b>Welches Gesetz ist bezüglich der Fragen des Datenschutzes für das Projekt
   ma&szlig;geblich?</b></p>
-  <p>Für öffentliche Stellen sowie private
-  Unternehmen ist das Bundesdatenschutzgesetz (BDSG) ma&szlig;geblich, für
-  öffentlichen Stellen der Länder (z.B. Universitäten) das
-  entsprechende Landesdatenschutzgesetz. (Vgl. <a href="http://www.ratswd.de/download/RatSWD_WP_2009/RatSWD_WP_90.pdf">Michael Häder (2009): Der Datenschutz in den Sozialwissenschaften. RatSWD Working Paper No. 90</a>), S. 6 f.
+  <p>Für öffentliche Stellen sowie private Unternehmen ist das Bundesdatenschutzgesetz (BDSG) ma&szlig;geblich, für
+  öffentlichen Stellen der Länder (z.B. Universitäten) das entsprechende Landesdatenschutzgesetz. (Vgl. <a href="http://www.ratswd.de/download/RatSWD_WP_2009/RatSWD_WP_90.pdf">Michael Häder (2009): Der Datenschutz in den Sozialwissenschaften. RatSWD Working Paper No. 90</a>), S. 6 f.
   In bestimmten Bereichen gelten bereichsspezifische Gesetze, die über dem
   Bundesdatenschutzgesetz bzw. den Landesdatenschutzgesetzen stehen. Für
   medizinischen Daten ist bspw. das Zehnte Sozialgesetzbuch (SBG X) anwendbar,
@@ -107,9 +102,9 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   findet seit dem 25.05.2018 Anwendung.</p>
   <p>Für Hochschulen finden weiterhin die Landesdatenschutzgesetze Anwendung, die bestimmte Regelungen der DSGVO
   ausgestalten können, z.B. Datenschutzgesetz Nordrhein-Westfalen (DSG
-  NRW) [3]</p>
+  NRW) [2]</p>
   <p>In bestimmten Bereichen gelten spezifische Gesetze, die über den Landesdatenschutzgesetzen bzw. Bundesdatenschutzgesetz
-  (BDSG-neu) [2] stehen.</p>
+  (BDSG-neu) [3] stehen.</p>
   <ul><li><p>Für medizinischen Daten ist bspw. das Zehnte Sozialgesetzbuch (SBG X) anwendbar,</p></li>
   <li><p>Für Daten des Mikrozensus das Bundesstatistikgesetz (BStatG).</p></li>
   <li><p>Für Forschung in Schulen in NRW das Schulgesetz NRW (SchulG NRW)</p></li></ul>
@@ -134,15 +129,22 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <li type="circle">Sozialgesetzbuch  X (z.B. für medizinische Daten)</li>
   <li type="circle">Bundesstatistikgesetz  (z.B. für Zensusdaten)</li>
   <li type="circle">Sonstiges:</p></li></ul>
+  <p>[1] <b>Verordnung (EU)
+  2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
+  <p>[2] Im Zuge der Anwendung der DSGVO liegt ein
+  Referentenentwurf für ein Nordrhein-Westfälisches
+  Datenschutz-Anpassungs- und Umsetzungsgesetz EU NRWDSAnpUG-EU) vor. <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a></p>
+  <p>[3] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  
   </td>
   <td>
-  <p><b>Which laws </b>are to be considered beside<b> the European GDPR regarding data protection issues for
+  <p><b>Which laws are to be considered beside the European GDPR regarding data protection issues for
   the research project?</b></p>
   <p>The European General Data Protection Regulation (GPDR) [1] takes precedence over national law. It applies since 25.05.2018.</p>
   <p>For universities, state data protection laws continue to apply, which may
-  be designed to comply with certain provisions of the GDPR, e. G. NRW [3]</p>
+  be designed to comply with certain provisions of the GDPR, e. G. NRW [2]</p>
   <p>In certain areas, specific laws apply. These
-  override the State Federal and Federal Data Protection Acts</p>
+  override the State Federal and Federal Data Protection Acts [3]</p>
   <ul><li><p>The Social Security Act X for medical data</p></li>
   <li><p>The Federal Statistics Act for census data</p></li>
   <li><p>For educational research in NRW the education act NRW</p></li></ul>
@@ -166,7 +168,13 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <li type="circle">Landesdatenschutzgesetz Thüringen (State Data Protection Act of Thuringia)</li>
   <li type="circle">Sozialgesetzbuch X (Social Security Act X), e.g. for medical data</li>
   <li type="circle">Bundesstatistikgesetz (Federal Statistics Act), e.g. for census data</li>
-  <li type="circle">Other:</p></li>
+  <li type="circle">Other:</p></li></ul>
+  <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
+  <p>[2] In the course of the application of the GDPR, there is a draft proposal
+  for a North Rhine-Westphalian Data Protection Adaptation and Implementation
+  Act (EU NRWDSAnpUG-EU). <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a>
+  <p>[3] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  </p>
   </td>
  </tr>
  <tr>
@@ -175,7 +183,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   Datensatz &quot;Angaben über die rassische und ethnische Herkunft, politische Meinungen, religiöse oder philosophische überzeugungen,
   Gewerkschaftszugehörigkeit, Gesundheit oder Sexualleben&quot; (BDSG &sect;3, Abs.9)?</b></p>
   <p>Solche Daten gelten als besonders sensibel und erfordern noch strengere Schutzma&szlig;nahmen, als bei personenbezogenen
-  Daten generell bereits erforderlich sind. <b> Wenn Sie diese Frage mit &quot;Ja&quot; beantworten, informieren Sie sich bei
+  Daten generell bereits erforderlich sind. Wenn Sie diese Frage mit &quot;Ja&quot; beantworten, informieren Sie sich bei
   der/dem Datenschutzbeauftragten Ihrer Institution, welche zusätzlichen Schutzma&szlig;nahmen notwendig sind.</p>
   </td>
   <td>
@@ -189,6 +197,8 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   Daten generell bereits erforderlich sind.</p>
   <p>Wenn Sie diese Frage mit &quot;Ja&quot; beantworten, informieren Sie sich bei der/dem Datenschutzbeauftragten Ihrer Institution, welche
   zusätzlichen Schutzma&szlig;nahmen notwendig sind.</p>
+  <p>[1] <b>Verordnung (EU)
+  2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   </td>
   <td>
   <p><b>Does the dataset contain personal data of special categories?</b></p>
@@ -199,6 +209,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   protective measures than are generally required for personal data.</p>
   <p>If you answer &quot;Yes&quot; to this question, please contact the data
   protection officer of your institution to find out what additional protection measures are necessary.</p>
+  <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   </td>
  </tr>
  <tr>
