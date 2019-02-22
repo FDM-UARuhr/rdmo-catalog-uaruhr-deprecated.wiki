@@ -1,6 +1,6 @@
 Welcome to the rdmo-catalog-uaruhr wiki!
 
-#### changes to GDPR relatet questions in the uaruhr-rdmo-catalogs
+#### changes to GDPR related questions in the uaruhr-rdmo-catalogs
 <table >
  <tr>  <th style="text-align: justify">
   <p><b>Old Question (german)</b></p>
