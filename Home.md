@@ -27,9 +27,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <td>
   <p><b>Enthält dieser Datensatz personenbezogene Daten?</b></p>
   <p>Der Umgang und die Verarbeitung <b>personenbezogener </b>Daten ist gesetzlich geregelt. Die EU-weit
-  einheitliche Anwendung erfolgt nach der EU-Datenschutz-Grundverordnung (DSGVO) [1]. Es gestattet Regelungsspielräume auf nationaler Ebene. In
-  Deutschland regelt dies das Bundesdatenschutzgesetz (BDSG-neu) [2], bzw. für Hochschulen gelten die individuellen Datenschutzgesetze der
-  Länder, z.B. Datenschutzgesetz Nordrhein-Westfalen (DSG NRW) [3].</p>
+  einheitliche Anwendung erfolgt nach der EU-Datenschutz-Grundverordnung (DSGVO) [1]. Sie gestattet Regelungsspielräume auf nationaler Ebene. In Deutschland regelt dies das Bundesdatenschutzgesetz (BDSG) [2]. Für Hochschulen gelten zum großen Teil die individuellen Datenschutzgesetze der Länder, z.B. das Datenschutzgesetz Nordrhein-Westfalen (DSG NRW) [3].</p>
   <p>Die europäische DSGVO definiert personenbezogene Daten als alle Informationen, die sich auf eine
   identifizierte oder identifizierbare natürliche Person beziehen (Art. 4 DSGVO, Abs. 1).</p>
   <p><b>Identifiziert</b> ist eine Person, wenn eindeutig erkennbar ist, zu welcher Person die Daten gehören.</p>
@@ -37,10 +35,10 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <p>Mehr Informationen zum Thema finden Sie auf der <a href="https://dsb.ruhr-uni-bochum.de/ds-gvo/">Webseite des Datenschutzbeauftragten der Ruhr-Universität Bochum. </a></p>
   <p>[1] <b>Verordnung (EU)
   2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
-  <p>[2] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  <p>[2] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
   <p>[3] Im Zuge der Anwendung der DSGVO liegt ein
   Referentenentwurf für ein Nordrhein-Westfälisches
-  Datenschutz-Anpassungs- und Umsetzungsgesetz EU NRWDSAnpUG-EU) vor. <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a></p>
+  Datenschutz-Anpassungs- und Umsetzungsgesetz EU NRWDSAnpUG-EU) vor. <a href="https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275">DSG NRW</a></p>
   </td>
   <td>
   <p><b>Does this dataset
@@ -60,10 +58,10 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <p>More information (in German only) can be found on the <a href="https://dsb.ruhr-uni-bochum.de/ds-gvo/">website of the
   data protection officer of the Ruhr-University Bochum. </a></p>
   <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
-  <p>[2] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  <p>[2] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
   <p>[3] In the course of the application of the GDPR, there is a draft proposal
   for a North Rhine-Westphalian Data Protection Adaptation and Implementation
-  Act (EU NRWDSAnpUG-EU). <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a></p>
+  Act (EU NRWDSAnpUG-EU). <a href="https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275">DSG NRW</a></p>
   </td>
  </tr>
  <tr><td> <p><b>Welches Gesetz ist bezüglich der Fragen des Datenschutzes für das Projekt
@@ -104,7 +102,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   ausgestalten können, z.B. Datenschutzgesetz Nordrhein-Westfalen (DSG
   NRW) [2]</p>
   <p>In bestimmten Bereichen gelten spezifische Gesetze, die über den Landesdatenschutzgesetzen bzw. Bundesdatenschutzgesetz
-  (BDSG-neu) [3] stehen.</p>
+  (BDSG) [3] stehen.</p>
   <ul><li><p>Für medizinischen Daten ist bspw. das Zehnte Sozialgesetzbuch (SBG X) anwendbar,</p></li>
   <li><p>Für Daten des Mikrozensus das Bundesstatistikgesetz (BStatG).</p></li>
   <li><p>Für Forschung in Schulen in NRW das Schulgesetz NRW (SchulG NRW)</p></li></ul>
@@ -133,8 +131,8 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] Im Zuge der Anwendung der DSGVO liegt ein
   Referentenentwurf für ein Nordrhein-Westfälisches
-  Datenschutz-Anpassungs- und Umsetzungsgesetz EU NRWDSAnpUG-EU) vor. <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a></p>
-  <p>[3] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  Datenschutz-Anpassungs- und Umsetzungsgesetz EU NRWDSAnpUG-EU) vor. <a href="https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275">DSG NRW</a></p>
+  <p>[3] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
   
   </td>
   <td>
@@ -172,8 +170,8 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] In the course of the application of the GDPR, there is a draft proposal
   for a North Rhine-Westphalian Data Protection Adaptation and Implementation
-  Act (EU NRWDSAnpUG-EU). <a href="https://www.landtag.nrw.de/Dokumentenservice/portal/WWW/dokumentenarchiv/Dokument/MMV17-409.pdf">landtag.nrw.de</a>
-  <p>[3] <a href="https://www.bfdi.bund.de/SharedDocs/Publikationen/Infobroschueren/INFO6.html">bfdi.bund.de</a></p>
+  Act (EU NRWDSAnpUG-EU). <a href="https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275">DSG NRW</a>
+  <p>[3] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
   </p>
   </td>
  </tr>
