@@ -32,7 +32,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   identifizierte oder identifizierbare natürliche Person beziehen (Art. 4 DSGVO, Abs. 1).</p>
   <p><b>Identifiziert</b> ist eine Person, wenn eindeutig erkennbar ist, zu welcher Person die Daten gehören.</p>
   <p><b>Identifizierbar</b> wird eine Person, wenn sie mittels Zusatzinformationen identifiziert werden kann.</p>
-  <p>Mehr Informationen zum Thema finden Sie auf der <a href="https://dsb.ruhr-uni-bochum.de/ds-gvo/">Webseite des Datenschutzbeauftragten der Ruhr-Universität Bochum. </a></p>
+  <p>Mehr Informationen zum Thema finden Sie auf der <a href="https://dsb.ruhr-uni-bochum.de/ds-gvo/">Webseite des Datenschutzbeauftragten der UA Ruhr. </a></p>
   <p>[1] <b>Verordnung (EU)
   2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
@@ -56,7 +56,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <p>A person becomes identifiable if it can be
   identified by means of additional information.</p>
   <p>More information (in German only) can be found on the <a href="https://dsb.ruhr-uni-bochum.de/ds-gvo/">website of the
-  data protection officer of the Ruhr-University Bochum. </a></p>
+  data protection officer of the UA Ruhr. </a></p>
   <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] <a href="http://www.gesetze-im-internet.de/bdsg_2018/">BDSG 2018</a></p>
   <p>[3] In the course of the application of the GDPR, there is a draft proposal
