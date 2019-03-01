@@ -91,7 +91,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <li type="circle">Landesdatenschutzgesetz  Thüringen</li>
   <li type="circle">Sozialgesetzbuch  X (z.B. für medizinische Daten)</li>
   <li type="circle">Bundesstatistikgesetz  (z.B. für Zensusdaten)</li>
-  <li type="circle">Sonstiges:</p></li></ul>
+  <li type="circle">Sonstiges:</li></p></ul>
   </td>
   <td>
   <p><b>Welche Gesetze sind  neben der europäischen DSGVO [1] bezüglich der Fragen des
@@ -126,7 +126,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <li type="circle">Landesdatenschutzgesetz  Thüringen</li>
   <li type="circle">Sozialgesetzbuch  X (z.B. für medizinische Daten)</li>
   <li type="circle">Bundesstatistikgesetz  (z.B. für Zensusdaten)</li>
-  <li type="circle">Sonstiges:</p></li></ul>
+  <li type="circle">Sonstiges:</li></p></ul>
   <p>[1] <b>Verordnung (EU)
   2016/679 </b><a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] Im Zuge der Anwendung der DSGVO liegt ein
@@ -166,7 +166,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <li type="circle">Landesdatenschutzgesetz Thüringen (State Data Protection Act of Thuringia)</li>
   <li type="circle">Sozialgesetzbuch X (Social Security Act X), e.g. for medical data</li>
   <li type="circle">Bundesstatistikgesetz (Federal Statistics Act), e.g. for census data</li>
-  <li type="circle">Other:</p></li></ul>
+  <li type="circle">Other:</li></p></ul>
   <p>[1] <b>Regulation (EU) 2016/679</b> <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">eur-lex.europa.eu</a></p>
   <p>[2] In the course of the application of the GDPR, there is a draft proposal
   for a North Rhine-Westphalian Data Protection Adaptation and Implementation
