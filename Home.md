@@ -128,7 +128,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <td>
   <p><b>Does the dataset contain personal data of special categories?</b></p>
   <p>According to the GDPR, this includes &#8220;personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person&#8217;s sex life or sexual orientation&#8220; (<a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">Art. 9(1) GPDR</a>).</p>
-  <p>Such data is considered to be particularly sensitive and requires even more stringent protective measures than are generally required for personal data.</p>
+  <p>Such data is considered to be particularly sensitive and requires even more stringent protective measures than those required for personal data in general.</p>
   <p>If you answer &quot;Yes&quot; to this question, please contact the data protection officer of your institution to find out what additional protection measures are necessary.</p>
   <ul>
     <li><a href="https://dsb.ruhr-uni-bochum.de/">Ruhr-University Bochum</a></li>
