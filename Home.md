@@ -85,7 +85,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   <p>Die <a href="http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679">EU-Datenschutz-Grundverordnung</a> hat Vorrang vor nationalem Recht. Sie findet seit dem 25.05.2018 Anwendung.</p>
   <p>Für Hochschulen finden weiterhin die Landesdatenschutzgesetze Anwendung, die bestimmte Regelungen der DSGVO ausgestalten können, z.B. <a href="https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275">Datenschutzgesetz Nordrhein-Westfalen</a></p>
   <p>In bestimmten Bereichen gelten spezifische Gesetze, die über den Landesdatenschutzgesetzen bzw. <a href="http://www.gesetze-im-internet.de/bdsg_2018/">Bundesdatenschutzgesetz</a> stehen.</p>
-  <ul><li><p>Für medizinischen Daten ist bspw. das Zehnte Sozialgesetzbuch (SBG X) anwendbar,</p></li>
+  <ul><li><p>Für medizinischen Daten ist bspw. das Zehnte Sozialgesetzbuch (SGB X) anwendbar,</p></li>
   <li><p>Für Daten des Mikrozensus das Bundesstatistikgesetz (BStatG).</p></li>
   <li><p>Für Forschung in Schulen in NRW das Schulgesetz NRW (SchulG NRW)</p></li></ul>
   <p>Demzufolge können je nach Forschungsprojekt
