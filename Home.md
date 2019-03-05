@@ -144,7 +144,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   </td>
   <td>
   <p><b>In welchem Umfang wird die &quot;informierte Einwilligung&quot; der Betroffenen eingeholt?</b></p>
-  <p>Grundsätzlich gilt, dass eine Erhebung, Verarbeitung, Archivierung und Veröffentlichung personenbezogener Daten nur zulässig ist, wenn eine entsprechende "informierte Einwilligung" der Betroffenen vorliegt. Nur in ganz wenigen Ausnahmefällen wird diese nicht benötigt.</p>
+  <p>Grundsätzlich gilt, die Erhebung, Verarbeitung, Archivierung und Veröffentlichung personenbezogener Daten ist nur zulässig, wenn eine entsprechende "informierte Einwilligung" der Betroffenen vorliegt. Nur in ganz wenigen Ausnahmefällen wird diese nicht benötigt.</p>
   <p>Bitte informieren Sie sich ggf. bei der/dem Datenschutzbeauftragten Ihrer Institution über die notwendigen Bedingungen für die Einwilligung.</p>
   <ul>
     <li><a href="https://dsb.ruhr-uni-bochum.de/">Ruhr-Universität Bochum</a></li>
@@ -154,7 +154,7 @@ mittels Zusatzinformationen ermittelt werden kann, um welche Person es geht. (Vg
   </td>
   <td>
   <p><b>To what extent is the 'informed consent' of the persons concerned obtained?</b></p>
-  <p>As a general rule, the collection, processing, archiving and publication of personal data is only admissible, if there is a corresponding 'informed consent' of the person concerned. Only in very few exceptional cases, this is not needed.</p>
+  <p>The collection, processing, archiving and publication of personal data is only admissible, if there is a corresponding 'informed consent' of the person concerned. Only in very few exceptional cases, this is not needed.</p>
   <p>Where required, please get in touch with the data protection officer of your institution for further information on the necessary conditions for consent.</p>
   <ul>
     <li><a href="https://dsb.ruhr-uni-bochum.de/">Ruhr-University Bochum</a></li>
