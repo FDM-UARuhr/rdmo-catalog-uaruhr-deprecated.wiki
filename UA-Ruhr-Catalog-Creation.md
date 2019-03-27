@@ -29,7 +29,7 @@ These elements can be easily changed as they are not referenced by any other ele
 |----------------|:----------|
 | questionset | refers to the parent element which in turn refers to its parent and so on |
 | order | defines the numerical position at which the question is displayed  |
-| path | a row of keys referring to the parent structure including the questions key sub-element, seperated by "/" |
+| path | a row of keys referring to the parent structure including the questions key sub-element, separated by "/" |
 | key | the individual questions key, separating the questions from its sibling elements in the same question set |
 | uri (attribute of the question)| the sum of `uri_prefix` + `path` |
 
@@ -50,4 +50,39 @@ Be careful changing one of these as they reference each other and changes must b
 The elements `attribute`, `optionset` and `condition` refer to elements in the respective files, e.g. rdmorganiser/conditions/rdmo.xml. If a new question is added with one or more of these, they need to be created in the respective files as well. They are organised very similar to question elements.
 
 #### limits of this approach
-The solution to maintaining the content of all catalogs in what is essentially one big catalog file comes along with limitations. **It is not possible to keep two different versions of the same question**, since currently there is no unique, independent identifier within the data model of RDMO. 
+The solution to maintaining the content of all catalogs in what is essentially one big catalog file comes along with limitations. **It is not possible to keep two different versions of the same question**, since currently there is no unique, independent identifier within the data model of RDMO. As a workaround, it is possible to add a new question in both, the tools/all_questions.xml and the cat_member.yaml files with new, unique values for `key`, `path` and `uri`.
+
+### Catalog Content Information
+The content information of all catalogs is saved in the tools/cat_member.yaml file. When this data is imported into python it is represented as a dictionary of dictionaries, except for the very first entry in the file which contains a list of keys and names for each catalog. 
+
+```
+catalogs:                                          # first dictionary entry, information about catalogs
+- - ua_ruhr                                        # start of the list, key of the first catalog
+  - UA Ruhr                                        # name of the first catalog 
+- - consultation                                   # key of the second catalog
+  - UA Ruhr-Consultation                           # name of the second catalog
+ua_ruhr/general/topic-research_question/title:     # second dictionary entry, question identifier `path`
+  ua_ruhr: true                                    # first sub-dictionary entry, determines content of the catalog
+  consultation: true                               # second sub-dictionary entry
+
+```
+
+For every question there has to be a corresponding entry in this file with information about **every catalog**. Otherwise the python script will throw a key error. However, this file does **not** need to be sorted in any way, except for the listed information at the top. 
+
+### Automatic Generation
+The file tools/automatic_catalog_creation.py will use the provided information above to generate all catalogs and saves them with their respective names at the rdmorganiser/questions/ directory. The script uses **python 3.X** syntax and can be run simply from the command line via `python automatic_catalog_creation.py`.
+
+Here are some important assumptions and choices made by the script.
+
+- two external libraries are installed on the system the script is supposed to run on
+  - a) [LXML](https://lxml.de/)
+  - b) [PyYAML](https://pyyaml.org/)
+- the provided information is in the same directory as the script
+- there is an existing output directory called rdmorganiser/questions/
+- for every question in all_questions.xml there is an entry in cat_member.yaml
+- there is no sorting of questions needed in either of the above mentioned files
+- there are only unique path and uri values in both files
+- each entry for a question in the yaml file has information about **all** catalogs that are mentioned at the top of the file
+- both files are valid XML and YAML, respectively
+- the only namespace is "http://purl.org/dc/elements/1.1/"
+- the script will **overwrite** every existing catalog in the output directory that matches a catalog name
