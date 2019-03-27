@@ -8,9 +8,9 @@
 
 ## Detailed Guide
 ### Catalogs
-In RDMO, catalogs are based on shallow structured XML-Files. Each file can only contain one complete catalog. Catalogs must be separated by having individual values for the path elements, uri attributes and the catalog > key element. The catalog is structured by definition of parent elements (e.g. `question A` has a defined parent `question set B`). The content and the order of the catalog is defined within each direct child of the root element `rdmo`, i.e. 'section`, `questionset` and `question`. Since maintaining repetitive content is labour intense and prone to errors this step was automated. 
+In RDMO, catalogs are based on shallow structured XML-Files. Each file can only contain one complete catalog. Catalogs must be separated by having individual values for the path elements, uri attributes and the `catalog > key` element. The catalog is structured by definition of parent elements (e.g. `question A` has a defined parent `question set B`). The content and the order of the catalog is defined within each direct child of the root element `rdmo`, i.e. `section`, `questionset` and `question`. Since maintaining repetitive content is labour intense and prone to errors this step was automated. 
 
-For automatic generation, the content of all catalogs and the information about catalog composition is kept in tools/all_questions.xml and tools/cat_member.yaml, respectively. The latter additionally provides the catalog name and the value of the catalog > key element to automatically separate the catalog for RDMO. 
+For automatic generation, the content of all catalogs and the information about catalog composition is kept in tools/all_questions.xml and tools/cat_member.yaml, respectively. The latter additionally provides the catalog name and the value of the `catalog > key` element to automatically separate the catalog for RDMO. 
 
 ### Questions
 #### editing content and structure
